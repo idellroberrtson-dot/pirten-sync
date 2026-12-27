@@ -1,0 +1,41 @@
+{
+  "sync": {
+    "source": "./source",
+    "target": "./target",
+    "checksum": true,
+    "dry_run": true,
+    "conflict": "both",
+    "keep_versions": 0,
+    "history_max_count": 0,
+    "history_max_bytes": 0,
+    "block_size": 131072
+  },
+  "status": {
+    "source": "./source",
+    "target": "./target"
+  },
+  "verify": {
+    "source": "./source",
+    "target": "./target"
+  },
+  "watch": {
+    "source": "./source",
+    "target": "./target",
+    "interval": 0.5,
+    "debounce": 2,
+    "dry_run": true
+  },
+  "serve": {
+    "target": "./target",
+    "host": "127.0.0.1",
+    "port": 8765,
+    "workers": 4
+  },
+  "push": {
+    "source": "./source",
+    "host": "127.0.0.1",
+    "port": 8765,
+    "workers": 2,
+    "rate_limit": "1MB/s"
+  }
+}
